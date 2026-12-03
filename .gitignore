@@ -1,7 +1,1 @@
-**/*
-!**/*.go
-!**/*.gitignore
-!**/
-!README.md
-!go.mod
-!go.sum
+input.txt

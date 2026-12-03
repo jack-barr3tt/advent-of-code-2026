@@ -1,0 +1,24 @@
+- name: obbvb
+  input: obbvb
+  part1: 16
+- name: roygbv
+  input: roygbv
+  part1: 11
+- name: vbgyor
+  input: vbgyor
+  part1: 30
+- name: vvvvvv
+  input: vvvvvv
+  part1: 35
+- name: rybryb
+  input: rybryb
+  part2: 32
+- name: vrvbvg
+  input: vrvbvg
+  part2: 33
+- name: groovyyoyo
+  input: groovyyoyo
+  part2: 55
+- name: roygbv repeated
+  input: roygbvroygbvroygbv
+  part2: 103

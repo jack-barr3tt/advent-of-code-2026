@@ -1,10 +1,9 @@
-package main
+package day01
 
 import (
-	"fmt"
-	"os"
 	"sort"
 
+	"github.com/jack-barr3tt/aocstuff"
 	mapstuff "github.com/jack-barr3tt/gostuff/maps"
 	slicestuff "github.com/jack-barr3tt/gostuff/slices"
 	stringstuff "github.com/jack-barr3tt/gostuff/strings"
@@ -35,9 +34,6 @@ func ranked(input string) [][]int {
 	return counts
 }
 
-func main() {
-	data, _ := os.ReadFile("input.txt")
-	input := string(data)
-	fmt.Println(part1(input))
-	fmt.Println(part2(input))
-}
+var solver = aocstuff.Solver{Part1: part1, Part2: part2}
+
+func init() { aocstuff.MustRegister(1, solver) }

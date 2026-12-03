@@ -1,9 +1,7 @@
-package main
+package day02
 
 import (
-	"fmt"
-	"os"
-
+	"github.com/jack-barr3tt/aocstuff"
 	slicestuff "github.com/jack-barr3tt/gostuff/slices"
 )
 
@@ -69,9 +67,6 @@ func part2(input string) any {
 	return total
 }
 
-func main() {
-	data, _ := os.ReadFile("input.txt")
-	input := string(data)
-	fmt.Println(part1(input))
-	fmt.Println(part2(input))
-}
+var solver = aocstuff.Solver{Part1: part1, Part2: part2}
+
+func init() { aocstuff.MustRegister(2, solver) }
