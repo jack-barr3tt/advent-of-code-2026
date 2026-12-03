@@ -11,43 +11,40 @@ var sequence = []rune{'r', 'o', 'y', 'g', 'b', 'v'}
 
 func costBetween(curr, target rune, locs map[rune]int) int {
 	cost := (locs[target] - locs[curr] + len(sequence)) % len(sequence)
-
 	if cost == 0 {
 		return len(sequence)
 	}
-
 	return cost
 }
 
-func main() {
-	data, _ := os.ReadFile("input.txt")
-
+func locations() map[rune]int {
 	locs := map[rune]int{}
 	for i, c := range sequence {
 		locs[c] = i
 	}
+	return locs
+}
 
-	part1 := 0
+func part1(input string) any {
+	locs := locations()
+	total := 0
 	curr := 'r'
-
-	for _, c := range string(data) {
+	for _, c := range input {
 		cost := costBetween(curr, c, locs)
-
-		part1 += cost
+		total += cost
 		curr = c
 	}
+	return total
+}
 
-	fmt.Println(part1)
-
-	curr = 'r'
-	part2 := 0
-
-	freq := slicestuff.Frequency(data)
-
+func part2(input string) any {
+	locs := locations()
+	curr := 'r'
+	total := 0
+	freq := slicestuff.Frequency([]byte(input))
 	for {
 		maxCost := 0
 		maxChar := ' '
-
 		for _, c := range sequence {
 			cost := costBetween(curr, c, locs)
 			if freq[byte(c)] > 0 && cost > maxCost {
@@ -55,11 +52,9 @@ func main() {
 				maxChar = c
 			}
 		}
-
 		curr = maxChar
-		part2 += maxCost
+		total += maxCost
 		freq[byte(curr)]--
-
 		found := false
 		for _, f := range freq {
 			if f > 0 {
@@ -67,11 +62,16 @@ func main() {
 				break
 			}
 		}
-
 		if !found {
 			break
 		}
 	}
+	return total
+}
 
-	fmt.Println(part2)
+func main() {
+	data, _ := os.ReadFile("input.txt")
+	input := string(data)
+	fmt.Println(part1(input))
+	fmt.Println(part2(input))
 }
