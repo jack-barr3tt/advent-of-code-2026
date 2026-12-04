@@ -3,8 +3,8 @@ module github.com/jack-barr3tt/advent-of-code-2026
 go 1.27.4
 
 require (
-	github.com/jack-barr3tt/aocstuff v0.1.0
-	github.com/jack-barr3tt/gostuff v0.0.0-20251225220019-9db048220f2d
+	github.com/jack-barr3tt/aocstuff v0.1.1
+	github.com/jack-barr3tt/gostuff v0.0.0-20261204125028-19e9d0bf491c
 )
 
 require (

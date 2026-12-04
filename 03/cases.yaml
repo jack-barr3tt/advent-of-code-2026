@@ -1,0 +1,80 @@
+- name: corners
+  input: |-
+    #...#
+    .....
+    .....
+    .....
+    #...#
+  part1: 1
+- name: offset-corners
+  input: |-
+    .#..#
+    .....
+    .....
+    .#..#
+  part1: 1
+- name: adjacent-pair
+  input: |-
+    .....
+    .....
+    .....
+    .##..
+    .##..
+  part1: 1
+- name: scattered
+  input: |-
+    #.###
+    .##.#
+    ##.##
+    .#.#.
+    .##.#
+  part1: 1
+- name: two-nested
+  input: |-
+    #..#
+    .##.
+    .##.
+    #..#
+  part1: 2
+- name: two-offset
+  input: |-
+    #...#
+    .....
+    ..#.#
+    .....
+    #.#.#
+  part1: 2
+- name: two-diagonal
+  input: |-
+    #...#..
+    .......
+    ..#...#
+    .......
+    #...#..
+    .......
+    ..#...#
+  part1: 2
+- name: two-mixed
+  input: |-
+    .##..
+    .##.#
+    .....
+    #.##.
+    ..##.
+  part1: 2
+- name: five
+  input: |-
+    #.#.#
+    .....
+    #.#.#
+    .....
+    #.#.#
+  part1: 5
+- name: filled
+  input: |-
+    #####
+    #####
+    #####
+    #####
+    #####
+  part1: 30
