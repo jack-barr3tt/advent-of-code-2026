@@ -10,10 +10,8 @@ github.com/hexops/gotextdiff v1.0.3 h1:gitA9+qJrrTCsiCl7+kh75nPqQt1cx4ZkudSTLoUq
 github.com/hexops/gotextdiff v1.0.3/go.mod h1:pSWU5MAI3yDq+fZBTazCSJysOMbxWL1BSow5/V2vxeg=
 github.com/jack-barr3tt/aocstuff v0.1.1 h1:iApjQoUcKM1MIo4TAqXX0UshLN2FgrVhpTSd6QhUvls=
 github.com/jack-barr3tt/aocstuff v0.1.1/go.mod h1:XkEWVmSBdwX+urAXrIg/i/kYYNpsaCG6j65SkiVAxFU=
-github.com/jack-barr3tt/gostuff v0.0.0-20251225220019-9db048220f2d h1:yTr3YJdnFoN8zqWWIMpyQhiu+ktUdiSZTgTRnYoGBps=
-github.com/jack-barr3tt/gostuff v0.0.0-20251225220019-9db048220f2d/go.mod h1:uNbdqphOXcqQIzr3+8XRJmZcbfP0KM5NGadAbTQLdTA=
-github.com/jack-barr3tt/gostuff v0.0.0-20261204125028-19e9d0bf491c h1:bODITSsOgg4VL7TzYL76Nese/uJwC4NM9BtJn4sG4lk=
-github.com/jack-barr3tt/gostuff v0.0.0-20261204125028-19e9d0bf491c/go.mod h1:uNbdqphOXcqQIzr3+8XRJmZcbfP0KM5NGadAbTQLdTA=
+github.com/jack-barr3tt/gostuff v0.1.3 h1:aEwnuvFO61V8ZF8AR+VVgDte4ABMOYtBXJaC5HhzeK4=
+github.com/jack-barr3tt/gostuff v0.1.3/go.mod h1:LRee2Wubo2rZhDWUOBmlfUNDobtiU9nrj6CvhEsWHuQ=
 github.com/joho/godotenv v1.5.1 h1:7eLL/+HRGLY0ldzfGMeQkb7vMd0as4CfYvUVzLqw0N0=
 github.com/joho/godotenv v1.5.1/go.mod h1:f4LDr5Voq0i2e/R5DDNOoa2zzDfwtkZa6DnEwAbqwq4=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=

@@ -8,6 +8,7 @@ import (
 	_ "github.com/jack-barr3tt/advent-of-code-2026/03"
 	_ "github.com/jack-barr3tt/advent-of-code-2026/04"
 	_ "github.com/jack-barr3tt/advent-of-code-2026/05"
+	_ "github.com/jack-barr3tt/advent-of-code-2026/06"
 	"github.com/jack-barr3tt/aocstuff"
 )
 
